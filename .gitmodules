@@ -19,7 +19,7 @@
 	url = https://github.com/Clownacy/clown68000
 [submodule "clownmdemu"]
 	path = core
-	url = https://github.com/Clownacy/clownmdemu
+	url = https://github.com/rtissera/clownmdemu-core
 [submodule "clowncd"]
 	path = clowncd
 	url = https://github.com/Clownacy/clowncd
